@@ -1,0 +1,1 @@
+"Change the delivery ethos of TeSS to be open development across nodes, a focus on core functionality and UX rather than novelty and a greater emphasis on curation procedures and content management by the TrCG and providers." - ELIXIR Training Platform Deliverable 3.1
